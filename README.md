@@ -1,6 +1,6 @@
 # Basic-Calculator
 
-This project us consist of five members:
+This project us consist of five members: chompoo
 1. Evelyn
 2. Cream
 3. Chua
